@@ -14,7 +14,7 @@ def fetch_github_repos(username)
   repos = JSON.parse(response.body)
   
   repos.each do |repo|
-    puts "Repo: #{repo["name"]}, Stars: #{repo["stargazers_count"]}"
+    puts "Repo: #{repo["name"]}, Stars: #{repo["stargazers_count"]}, Language: #{repo["language"]}"
   end
 end
 
